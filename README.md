@@ -8,40 +8,33 @@
 
 <img align="left" src="caine.png" width="400" alt="Caine">
 
-<p align="right">
-  <sub><sub>hello</sub></sub>
-  <img src="Kinger.png" width="60" align="absmiddle" alt="Kinger">
-</p>
-
 <p align="center">
-  <img src="caine-bee.gif" width="220" alt="Caine and Bee">
+  <img src="caine-bee.gif" width="350" alt="Caine and Bee">
 </p>
 
 🎪✨ **WELL, WELL, WELL! LOOK WHO'S ENTERED THE AMAZING DIGITAL PROFILE!** ✨🎪
 
 "HAHAHA! Ladies, gentlemen, and questionable life forms! Allow me to introduce our newest participant!"
 
-**» Name:** [Your name!]<br>
-**» Nicknames:** [Your nicknames]<br>
-**» Pronouns:** [Your pronouns]<br>
-**» Age:** [Your age]<br>
-**» Likes:** [Your interests]<br>
-**» Dislikes:** [Things you dislike]<br>
-**» Hobbies:** [Your hobbies]<br>
-**» Personality:** [Describe yourself!]<br>
+» **Name:** [ITS A SECRET!]<br>
+» **Nicknames:** Call me "IUMINA"<br>
+» **Pronouns:** She/her<br>
+» **Age:** Im a teen<br>
+» **Likes:** I love spaghetti, fav color is brown, I LOVE CAINE VERY VERY VERY MUCH I also love ragatha<br>
+» **Dislikes:** idk what i dislike... sorry<br>
+» **Hobbies:** I love to draw and read!<br>
+» **Personality:** i dont talk so much but once i get comfortable with someone, I'd be loud! i cant explain shit
 
-**» A few things about this wonderful human!**
-Oh, how fascinating! A unique individual with their own thoughts, interests, and peculiar little habits! Isn't that just WONDERFUL?!
+» **A few things about this wonderful human!** Oh, how fascinating! A unique individual with their own thoughts, interests, and peculiar little habits! Isn't that just WONDERFUL?!
 
-**» Before you proceed...**
-Please enjoy your stay, interact, have fun, and remember...
+» **Before you proceed...** Please enjoy your stay, interact, have fun, and remember...
 
-# THE SHOW MUST GO ON!!! 🎭
+## THE SHOW MUST GO ON!!! 🎭
 
 <details>
-<summary>Click for more info...</summary>
+<summary>Click for my LINKS!...</summary>
 <br>
-Put any extra links (like Atabook or Color My Tree) inside here!
+still making...
 </details>
 
 <br clear="left"/>
