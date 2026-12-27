@@ -6,14 +6,16 @@
   ❤🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪~🎪❤
 </p>
 
-<img align="left" src="caine.png" width="500" alt="Caine">
+<img align="left" src="caine.png" width="400" alt="Caine">
 
 <p align="right">
   <sub><sub>hello</sub></sub>
   <img src="Kinger.png" width="60" align="absmiddle" alt="Kinger">
 </p>
 
-<br><br><br><br><br><br><br>
+<p align="center">
+  <img src="caine-bee.gif" width="220" alt="Caine and Bee">
+</p>
 
 🎪✨ **WELL, WELL, WELL! LOOK WHO'S ENTERED THE AMAZING DIGITAL PROFILE!** ✨🎪
 
